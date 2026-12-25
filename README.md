@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SkillBridge
 
 A student-powered skill exchange landing page built with React and Vite.
@@ -57,3 +58,6 @@ npm run lint
 ## Current scope
 
 The current version includes the landing page, sample skill and community content, client-side skill search and category filtering, responsive navigation, and a frontend-only student registration form. Registration submissions are not persisted to a database yet.
+=======
+# SkillBridge
+>>>>>>> ffb449a127da8f467c53e89d7add536baaeadd32
